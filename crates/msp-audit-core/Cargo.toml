@@ -1,0 +1,34 @@
+[package]
+name = "msp-audit-core"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+description = "Domain rules and encrypted local storage for Astrion"
+
+[dependencies]
+blake3.workspace = true
+csv.workspace = true
+epaint_default_fonts.workspace = true
+idna.workspace = true
+ipnet.workspace = true
+openssl.workspace = true
+printpdf.workspace = true
+rand.workspace = true
+reqwest.workspace = true
+rustls.workspace = true
+rusqlite.workspace = true
+serde.workspace = true
+serde_json.workspace = true
+sha2.workspace = true
+thiserror.workspace = true
+time.workspace = true
+tracing.workspace = true
+url.workspace = true
+uuid.workspace = true
+x509-parser.workspace = true
+zeroize.workspace = true
+zip.workspace = true
+
+[target.'cfg(windows)'.dependencies]
+windows-sys = { version = "0.59.0", features = ["Win32_Foundation", "Win32_NetworkManagement_Dns", "Win32_Security_Cryptography"] }

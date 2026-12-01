@@ -1,0 +1,192 @@
+[advisories]
+version = 2
+unmaintained = "workspace"
+yanked = "deny"
+ignore = []
+
+[licenses]
+version = 2
+confidence-threshold = 0.93
+allow = [
+    "MIT",
+    "MIT-0", # Permissive AWS-LC source files pulled by reqwest/rustls.
+    "Apache-2.0",
+    "blessing",
+    "BSL-1.0",
+    "BSD-2-Clause",
+    "BSD-3-Clause",
+    "ISC",
+    "Zlib",
+    "CC0-1.0",
+    "CDLA-Permissive-2.0",
+    "Unicode-3.0",
+    "OFL-1.1",
+    "Ubuntu-font-1.0",
+    "WTFPL",
+]
+exceptions = []
+
+[bans]
+multiple-versions = "deny"
+wildcards = "deny"
+highlight = "all"
+
+[[bans.skip]]
+name = "bitflags"
+version = "=1.3.2"
+reason = "Legacy platform-only dependency; newer bitflags is used elsewhere."
+
+[[bans.skip]]
+name = "foreign-types"
+version = "=0.3.2"
+reason = "openssl crate pin; winit pulls 0.5 for core-graphics."
+
+[[bans.skip]]
+name = "foreign-types-shared"
+version = "=0.1.1"
+reason = "openssl crate pin; winit pulls 0.3 for core-graphics."
+
+[[bans.skip]]
+name = "calloop"
+version = "=0.13.0"
+reason = "Optional native window-system dependency pulled by the pinned egui stack."
+
+[[bans.skip]]
+name = "cpufeatures"
+version = "=0.3.1"
+reason = "Transitive crypto dependency version split."
+
+[[bans.skip]]
+name = "getrandom"
+version = "=0.4.3"
+reason = "Transitive dependency version split; direct RNG uses the 0.2 API."
+
+[[bans.skip]]
+name = "jni-sys"
+version = "=0.3.1"
+reason = "Android-only dependency of the pinned GUI stack."
+
+[[bans.skip]]
+name = "linux-raw-sys"
+version = "=0.12.1"
+reason = "Linux-only transitive dependency version split."
+
+[[bans.skip]]
+name = "miniz_oxide"
+version = "=0.8.9"
+reason = "Transitive compression dependency version split."
+
+[[bans.skip]]
+name = "objc2"
+version = "=0.5.3"
+reason = "Apple-only native GUI dependency version split."
+
+[[bans.skip]]
+name = "objc2-app-kit"
+version = "=0.2.2"
+reason = "Apple-only native GUI dependency version split."
+
+[[bans.skip]]
+name = "objc2-foundation"
+version = "=0.2.2"
+reason = "Apple-only native GUI dependency version split."
+
+[[bans.skip]]
+name = "redox_syscall"
+version = "=0.4.1"
+reason = "Redox-only transitive dependency version split."
+
+[[bans.skip]]
+name = "redox_syscall"
+version = "=0.5.18"
+reason = "Redox-only transitive dependency version split."
+
+[[bans.skip]]
+name = "rustix"
+version = "=0.38.44"
+reason = "Transitive platform dependency version split."
+
+[[bans.skip]]
+name = "syn"
+version = "=3.0.10"
+reason = "Procedural macro dependency version split; workspace macros use syn 2."
+
+[[bans.skip]]
+name = "thiserror"
+version = "=2.0.21"
+reason = "The application uses thiserror 1 while upstream PDF/database dependencies use thiserror 2."
+
+[[bans.skip]]
+name = "thiserror-impl"
+version = "=2.0.21"
+reason = "Procedural macro counterpart of the upstream thiserror 2 dependency."
+
+[[bans.skip]]
+name = "windows-sys"
+version = "=0.52.0"
+reason = "Transitive Windows GUI dependency version split."
+
+[[bans.skip]]
+name = "windows-sys"
+version = "=0.61.2"
+reason = "Transitive ZIP dependency version split; app APIs use windows-sys 0.59."
+
+[[bans.skip]]
+name = "block-buffer"
+version = "=0.12.1"
+reason = "printpdf/lopdf uses digest 0.11; the core hashing API uses digest 0.10."
+
+[[bans.skip]]
+name = "crypto-common"
+version = "=0.2.2"
+reason = "Transitive crypto dependency version required by the PDF parser."
+
+[[bans.skip]]
+name = "digest"
+version = "=0.11.3"
+reason = "printpdf/lopdf crypto stack; core uses the 0.10 digest API."
+
+[[bans.skip]]
+name = "heck"
+version = "=0.4.1"
+reason = "Ouroboros macro dependency in allsorts; CLI derives use heck 0.5."
+
+[[bans.skip]]
+name = "rand"
+version = "=0.10.4"
+reason = "printpdf/lopdf transitive RNG; application code uses rand 0.8."
+
+[[bans.skip]]
+name = "rand_core"
+version = "=0.10.1"
+reason = "Required by the PDF library's rand 0.10 dependency."
+
+[[bans.skip]]
+name = "sha2"
+version = "=0.11.1"
+reason = "printpdf/lopdf transitive hashing; application code uses sha2 0.10."
+
+[[bans.skip]]
+name = "weezl"
+version = "=0.2.1"
+reason = "printpdf/lopdf requires the newer LZW API than the image stack."
+
+[[bans.skip]]
+name = "core-foundation"
+version = "=0.10.1"
+reason = "Apple-only platform-verifier dependency; the GUI stack uses 0.9.4."
+
+[[bans.skip]]
+name = "nom"
+version = "=7.1.3"
+reason = "Required by x509-parser/asn1-rs; lopdf uses nom 8."
+
+[[bans.skip]]
+name = "synstructure"
+version = "=0.13.2"
+reason = "Required by x509-parser/asn1-rs; ICU dependencies use synstructure 0.14."
+
+[sources]
+unknown-registry = "deny"
+unknown-git = "deny"
+allow-registry = ["https://github.com/rust-lang/crates.io-index"]

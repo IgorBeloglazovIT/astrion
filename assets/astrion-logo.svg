@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 300" role="img" aria-labelledby="title">
+  <title id="title">Astrion</title>
+  <g fill="none" stroke="#050505" stroke-linecap="round">
+    <ellipse cx="177" cy="149" rx="151" ry="56" transform="rotate(-28 177 149)" stroke-width="15"/>
+  </g>
+  <path
+    fill="#050505"
+    fill-rule="evenodd"
+    d="M52 258 151 47c5-11 16-18 27-18s22 7 27 18l100 211h-69l-58-130-59 130H52Zm95-46h62l-31-69-31 69Z"
+  />
+  <path
+    d="M31 222c55-11 102-42 147-81 51-45 99-77 145-80"
+    fill="none"
+    stroke="#050505"
+    stroke-linecap="round"
+    stroke-width="15"
+  />
+  <text
+    x="370"
+    y="213"
+    fill="#050505"
+    font-family="Montserrat, Avenir Next, Arial, sans-serif"
+    font-size="126"
+    font-weight="600"
+    letter-spacing="10"
+  >ASTRION</text>
+</svg>

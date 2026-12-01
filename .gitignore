@@ -1,0 +1,15 @@
+/target/
+/dist/
+/data/
+/logs/
+/reports/
+*.db
+*.db-shm
+*.db-wal
+key.bin
+.env
+.idea/
+.vscode/
+*.user
+*.suo
+*.pdb

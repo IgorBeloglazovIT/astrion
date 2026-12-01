@@ -1,0 +1,16 @@
+[package]
+name = "msp-audit-ui"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+description = "Russian-language egui screens for Astrion"
+
+[dependencies]
+eframe.workspace = true
+msp-audit-core = { path = "../msp-audit-core", version = "0.1.0" }
+msp-audit-win = { path = "../msp-audit-win", version = "0.1.0" }
+serde_json.workspace = true
+time.workspace = true
+tracing.workspace = true
+url.workspace = true

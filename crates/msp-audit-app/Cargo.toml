@@ -1,0 +1,25 @@
+[package]
+name = "msp-audit-app"
+version.workspace = true
+edition.workspace = true
+rust-version.workspace = true
+license.workspace = true
+description = "Astrion Windows desktop application"
+
+[[bin]]
+name = "msp-audit"
+path = "src/main.rs"
+
+[dependencies]
+clap.workspace = true
+eframe.workspace = true
+msp-audit-core = { path = "../msp-audit-core", version = "0.1.0" }
+msp-audit-ui = { path = "../msp-audit-ui", version = "0.1.0" }
+msp-audit-win = { path = "../msp-audit-win", version = "0.1.0" }
+tracing-subscriber.workspace = true
+tracing-appender.workspace = true
+tracing.workspace = true
+
+[dev-dependencies]
+image = { version = "0.25", default-features = false, features = ["png"] }
+serde_json.workspace = true
